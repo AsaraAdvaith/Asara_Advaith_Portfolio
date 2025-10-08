@@ -1,0 +1,25 @@
+
+/* Simple, clean, recruiter-friendly styles */
+:root{--maxw:900px;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:#101010;line-height:1.5;background:#f7f8fb}
+.container{max-width:var(--maxw);margin:0 auto;padding:20px}
+.hero{background:white;padding:24px 0;border-bottom:1px solid #e6e9ef}
+.hero .container{display:flex;gap:20px;align-items:center}
+.photo{width:150px;height:150px;object-fit:cover;border-radius:8px;border:2px solid #e0e6f0}
+.intro h1{margin:0;font-size:22px}
+.role{margin:6px 0;color:#2b5bd7;font-weight:600}
+.contact a{color:#111;text-decoration:none}
+.links a{color:#2b5bd7;text-decoration:none}
+.btn{display:inline-block;padding:8px 12px;border-radius:6px;background:#2b5bd7;color:white;text-decoration:none;margin-top:8px}
+main{padding:28px 0}
+h2{font-size:18px;margin:10px 0 8px}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:white;padding:8px 10px;border-radius:6px;border:1px solid #e6e9ef}
+.project{background:white;padding:12px;border-radius:8px;margin-bottom:12px;border:1px solid #e6e9ef}
+ul{padding-left:18px}
+footer{padding:18px;text-align:center;color:#666;font-size:13px}
+@media(max-width:720px){
+  .hero .container{flex-direction:column;align-items:center;text-align:center}
+  .intro h1{font-size:20px}
+}
